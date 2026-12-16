@@ -147,7 +147,7 @@ html_theme_options = {"mda_official": True}
 # For RTD theme: custom.css to override theme defaults.
 html_static_path = ['_static']
 # html_css_files = []
-
+html_css_files = ['custom.css']
 
 # The name of an image file (relative to this directory) to place at the top
 # of the sidebar. -- use theme (only enable if NOT using html_sidebars)
